@@ -1,0 +1,27 @@
+.tooltip-box {
+  position: absolute;
+  bottom: 125%; /* Show above the text */
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 6px 12px;
+  background-color: #333;
+  color: #fff;
+  border-radius: 4px;
+  white-space: nowrap;
+  font-size: 0.85rem;
+  pointer-events: none;
+  opacity: 0.9;
+  z-index: 100;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+.tooltip-box::after {
+  content: '';
+  position: absolute;
+  top: 100%; /* Arrow below the box */
+  left: 50%;
+  margin-left: -5px;
+  border-width: 5px;
+  border-style: solid;
+  border-color: #333 transparent transparent transparent;
+}
